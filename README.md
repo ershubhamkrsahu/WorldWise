@@ -63,7 +63,7 @@
 
 > Add a link to your deployed project.
 
-- [Live Demo Link](https://royjumahworldwise.netlify.app/)
+- [Live Demo Link](https://worldwise-ershubhamkrsahu.vercel.app/)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -94,7 +94,7 @@ Clone this repository to your desired folder:
 
 ```sh
  $ cd my-folder
- $ git clone https://github.com/RoyJumah/WorldWise.git
+ $ git clone https://github.com/ershubhamkrsahu/WorldWise.git
 ```
 
 ### Usage
@@ -126,6 +126,7 @@ To run tests, run the following command:
 - GitHub: [@RoyJumah](https://github.com/RoyJumah)
 - Twitter: [@_royissues](https://twitter.com/_royissues)
 - LinkedIn: [Roy Jumah](https://www.linkedin.com/in/roy-jumah/)
+- Email: er.shubhamkrsahu@gmail.com
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -151,7 +152,7 @@ To run tests, run the following command:
 
 Contributions, issues, and feature requests are welcome!
 
-Feel free to check the [issues page](https://github.com/RoyJumah/WorldWise.git).
+Feel free to check the [issues page](https://github.com/ershubhamkrsahu/WorldWise/issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
